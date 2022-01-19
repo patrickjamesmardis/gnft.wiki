@@ -21,7 +21,7 @@
 
 ## Iteration 1 Work Plan:
 
-Iteration 1 will result in contracts that define the NFT and Market along with a web app that allows users to mint NFTs. The following features will be completed:
+Iteration 1 will result in NFT and Market contracts, along with a web app that allows users to mint NFTs. The following features will be completed:
 - Architecture Setup
 - CI + DNS Setup
 - Header + Side Rail UI
