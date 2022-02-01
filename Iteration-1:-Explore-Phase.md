@@ -28,19 +28,19 @@ Since the connection to a user's wallet is used in many layers of this app, I us
 
 ### App Shell
 Using carbon components, I created the app's UI shell. This includes a side navigation for the four main pages: create, browse, my tokens, and creator dashboard. It also includes a button to connect to the user's wallet. I also added a simple coming soon page with images of tokens from my feasibility tests.
-![GNFT Header, Side Rail, Coming Soon Screenshot](./images/screenshot-1.png)
+![GNFT App Shell and Coming Soon Page](https://github.com/patrickjamesmardis/gnft/blob/dev/process/i1/screenshot-1.png)
 
 ### Create + Mint
 The create page allows a user to edit a P5 sketch and mint the sketch as an NFT. I'm using the ace editor component to support editing the sketch's draw function. As the user updates the code, the function controlling the sketch is updated as well. The title and description are also editable components, so the user has full control of the metadata being stored with the NFT. The pause/play button toggles the sketch playback, and the mint button begins the minting process. The minting process begins by capturing the data inside the canvas element and saving it as an image on IPFS. Once the image is saved, its URL is added to the rest of the data and stored on IPFS. The URL for the metadata triggers the NFT contract's mint function which requires the user to sign the transaction in their wallet. After the transaction is signed and confirmed, the page is redirected to display the token's data. More features will be added in coming iterations as I work on the graphical sketch controls.
-![GNFT Create Page: Create a P5 Sketch NFT](./images/screenshot-2.png)
+![GNFT Create Page](https://github.com/patrickjamesmardis/gnft/blob/dev/process/i1/screenshot-2.png)
 
 ### Token View
 The token page uses Next's dynamic routing to render the page using the token's ID. This page retrieves the token's metadata URL from the NFT contract and then displays the data that is stored on IPFS. More features will be added in coming iterations as I work on adding the market functionality.
-![GNFT Token Page: P5 Sketch NFT Metadata](./images/screenshot-3.png)
+![GNFT Token Page](https://github.com/patrickjamesmardis/gnft/blob/dev/process/i1/screenshot-3.png)
 
 ## Deliverables
 This iteration's app is deployed to [alpha.g-nft.app](https://alpha.g-nft.app). Some gifs of app are below.
 
-![GNFT Screen Recording: Connect Wallet + Edit Sketch](./images/process-1.gif)
-![GNFT Screen Recording: Mint Token](./images/process-2.gif)
-![GNFT Screen Recording: View Token](./images/process-3.gif)
+![GNFT Screen Recording](https://github.com/patrickjamesmardis/gnft/blob/dev/process/i1/process-1.gif)
+![GNFT Screen Recording](https://github.com/patrickjamesmardis/gnft/blob/dev/process/i1/process-2.gif)
+![GNFT Screen Recording](https://github.com/patrickjamesmardis/gnft/blob/dev/process/i1/process-3.gif)
