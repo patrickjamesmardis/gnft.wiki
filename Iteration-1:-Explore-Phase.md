@@ -9,8 +9,6 @@
 - Wallet Connection
 - Mint NFT
 
-With these configurations, I was ready to work on the NFT and Market contracts. The NFT contract follows the standards set by ERC721 and defines the logic for minting and transferring a token.
-
 ## Iteration 1 Work Accomplished
 This iteration was successful in implementing the features listed above. 
 
