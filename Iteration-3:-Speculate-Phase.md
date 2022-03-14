@@ -1,22 +1,22 @@
 ## Feature List
 
-| High            | Workload | Medium                        | Workload | Low        | Workload | Completed              |
-| --------------- | -------- | ----------------------------- | -------- | ---------- | -------- | ---------------------- |
-| Create UI       | 1        | Sample Sketches               | 4        | Landing UI | 1        | Architecture Setup     |
-| Token UI        | 1        | Profile UI + Contract         | 5        | Help UI    | 3        | CI + DNS Setup         |
-| Browse UI       | 1        | TX Notifications (text/email) | 2        |            |          | Header + Side Rail UI  |
-| Dashboard UI    | 1        | Video Storage                 | 2        |            |          | P5 Sketch Code Editor  |
-| Owned Tokens UI | 1        |                               |          |            |          | IPFS Storage           |
-|                 |          |                               |          |            |          | Mint NFT               |
-|                 |          |                               |          |            |          | View owned tokens      |
-|                 |          |                               |          |            |          | View created tokens    |
-|                 |          |                               |          |            |          | NFT Contract           |
-|                 |          |                               |          |            |          | Market Contract        |
-|                 |          |                               |          |            |          | Wallet Connection      |
-|                 |          |                               |          |            |          | P5 Sketch GUI Controls |
-|                 |          |                               |          |            |          | P5 Sketch Parser       |
-|                 |          |                               |          |            |          | List NFT               |
-|                 |          |                               |          |            |          | Purchase NFT           |
+| High            | Workload | Medium                | Workload | Low        | Workload | Completed              |
+| --------------- | -------- | --------------------- | -------- | ---------- | -------- | ---------------------- |
+| Create UI       | 1        | Sample Sketches       | 4        | Landing UI | 1        | Architecture Setup     |
+| Token UI        | 1        | Profile UI + Contract | 5        | Help UI    | 3        | CI + DNS Setup         |
+| Browse UI       | 1        | TX Notifications      | 2        |            |          | Header + Side Rail UI  |
+| Dashboard UI    | 1        | Video Storage         | 2        |            |          | P5 Sketch Code Editor  |
+| Owned Tokens UI | 1        |                       |          |            |          | IPFS Storage           |
+|                 |          |                       |          |            |          | Mint NFT               |
+|                 |          |                       |          |            |          | View owned tokens      |
+|                 |          |                       |          |            |          | View created tokens    |
+|                 |          |                       |          |            |          | NFT Contract           |
+|                 |          |                       |          |            |          | Market Contract        |
+|                 |          |                       |          |            |          | Wallet Connection      |
+|                 |          |                       |          |            |          | P5 Sketch GUI Controls |
+|                 |          |                       |          |            |          | P5 Sketch Parser       |
+|                 |          |                       |          |            |          | List NFT               |
+|                 |          |                       |          |            |          | Purchase NFT           |
 
 ## Iteration 3 Work Plan:
 
