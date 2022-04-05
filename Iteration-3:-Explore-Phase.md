@@ -18,6 +18,9 @@ In this iteration, I added the functionality to create a block for all of the p5
 ### Token UI
 I update the token page to link to the profile of the user who created and/or owns the token.
 
+### Profiles
+I implemented a Firebase Firestore Database to store the username of an address, and I used Firebase Cloud Functions to create an API to read and update these usernames.
+
 ### Wallet Connection
 I received some feedback that the UX of creating a wallet and authenticating can be pretty clunky, so I found a custodial wallet solution, magic.link. This allows users to create a wallet using just thier phone number without needing to manage their private keys.
 
