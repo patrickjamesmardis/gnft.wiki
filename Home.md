@@ -1,6 +1,7 @@
 ## Process Documentation
 | Entry Title                                                                                                  | Date   |
 | ------------------------------------------------------------------------------------------------------------ | ------ |
+| [Iteration 3: Close Phase](https://github.com/patrickjamesmardis/gnft/wiki/Iteration-3:-Close-Phase)         | Apr 26 |
 | [Iteration 3: Adapt Phase](https://github.com/patrickjamesmardis/gnft/wiki/Iteration-3:-Adapt-Phase)         | Apr 22 |
 | [Iteration 3: Explore Phase](https://github.com/patrickjamesmardis/gnft/wiki/Iteration-3:-Explore-Phase)     | Apr 5  |
 | [Iteration 3: Speculate Phase](https://github.com/patrickjamesmardis/gnft/wiki/Iteration-3:-Speculate-Phase) | Mar 15 |
